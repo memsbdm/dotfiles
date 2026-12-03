@@ -216,7 +216,7 @@ automatically-unhide-macos-hidden-apps = false
 
 [[on-window-detected]]
     if.app-id = 'dev.kdrag0n.MacVirt'
-    run = 'move-node-to-workspace 2'
+    run = 'move-node-to-workspace 7'
 
 [[on-window-detected]]
     if.app-id = 'com.hnc.Discord'
